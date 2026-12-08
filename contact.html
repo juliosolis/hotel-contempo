@@ -177,19 +177,35 @@
                         </div>
                         <div class="comment-form center">
                             <p>Request an appointment or a reservation by filling out the form below.</p>
-                            <div id="message"></div>
-                            <form class="input-fields" method="post" action="contact.php" name="contactform"
-                                  id="contactform">
+                            <form class="af-form-wrapper input-fields" method="post" accept-charset="UTF-8"
+                                  action="https://www.aweber.com/scripts/addlead.pl" id="contactform">
+                                <input type="hidden" name="meta_web_form_id" value="1364483457"/>
+                                <input type="hidden" name="meta_split_id" value=""/>
+                                <input type="hidden" name="listname" value="awlist4204078"/>
+                                <input type="hidden" name="redirect" value="http://www.hotelcontempo.com/thankyou.html"/>
+                                <input type="hidden" name="meta_adtracking" value="Hotel_Comtempo_Huéspedes"/>
+                                <input type="hidden" name="meta_message" value="1"/>
+                                <input type="hidden" name="meta_required" value="name,email,custom box"/>
+                                <input type="hidden" name="meta_tooltip" value="name||Name,,email||Email,,custom web||Web,,custom box||Enter your message"/>
                                 <div class="row">
-                                    <div class="col-md-4"><input id="name" name="name" type="text"
-                                                                 placeholder="Complete Name *"/></div>
-                                    <div class="col-md-4"><input id="email" name="email" type="email"
-                                                                 placeholder="Email Address *"/></div>
-                                    <div class="col-md-4"><input type="text" placeholder="Website"/></div>
-                                    <div class="col-md-12"><textarea id="comments" name="comments"
-                                                                     placeholder="Enter Your Message"></textarea></div>
+                                    <div class="col-md-4">
+                                        <label for="name">Full name *</label>
+                                        <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required/>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label for="email">Email address *</label>
+                                        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required/>
+                                    </div>
+                                    <div class="col-md-4">
+                                        <label for="website">Website</label>
+                                        <input id="website" name="custom web" type="text" autocomplete="url" maxlength="500"/>
+                                    </div>
                                     <div class="col-md-12">
-                                        <button id="submit" class="book-now submit" type="submit">Submit Now</button>
+                                        <label for="comments">Message *</label>
+                                        <textarea id="comments" name="custom box" maxlength="5000" required></textarea>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <button id="submit" name="submit" class="book-now submit" type="submit">Submit Now</button>
                                     </div>
                                 </div>
                             </form>

@@ -2,3 +2,7 @@
 .sass-cache
 *prueba*
 /nbproject/
+/reportes/
+/dist/
+/.wrangler/
+/.dev.vars*
