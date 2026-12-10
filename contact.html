@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="">
+<html lang="en">
 <head>
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <title>Hotel Contempo</title>
@@ -24,6 +24,13 @@
     <link rel="stylesheet" type="text/css" href="css/settings.css" media="screen"/>
     <!-- lesther nb -->
     <link rel="stylesheet" type="text/css" href="css/nearbooking.css"/>
+    <style>
+        #TA_selfserveprop644 > #CDSWIDSSP {
+            /* Tripadvisor injects a fixed inline width of 240px. */
+            width: 100% !important;
+            box-sizing: border-box;
+        }
+    </style>
     <!-- Hotjar Tracking Code for hotelcontempo.com -->
     <script>
         (function (h, o, t, j, a, r) {
@@ -97,7 +104,7 @@
             <div class="container">
                 <nav>
                     <ul>
-                        <li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+                        <li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
                         <li><a href="rooms.html" title="rooms hotel nicaragua contempo">Rooms</a></li>
                         <li><a href="facilities.html" title="rooms hotel nicaragua facilities">Facilities</a></li>
                         <li><a href="community/community.html" title="nicaragua traveling">Blog</a></li>
@@ -126,7 +133,7 @@
 
         <div class="responsive-menu">
             <ul>
-                <li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+                <li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
                 <li><a href="rooms.html" title="">Rooms</a></li>
                 <li><a href="restaurant.html" title="">Azul restaurant</a></li>
                 <li><a href="facilities.html" title="">Facilities</a></li>
@@ -176,23 +183,9 @@
                             <h4>Send Us Message</h4>
                         </div>
                         <div class="comment-form center">
-                            <p>Request an appointment or a reservation by filling out the form below.</p>
-                            <div id="message"></div>
-                            <form class="input-fields" method="post" action="contact.php" name="contactform"
-                                  id="contactform">
-                                <div class="row">
-                                    <div class="col-md-4"><input id="name" name="name" type="text"
-                                                                 placeholder="Complete Name *"/></div>
-                                    <div class="col-md-4"><input id="email" name="email" type="email"
-                                                                 placeholder="Email Address *"/></div>
-                                    <div class="col-md-4"><input type="text" placeholder="Website"/></div>
-                                    <div class="col-md-12"><textarea id="comments" name="comments"
-                                                                     placeholder="Enter Your Message"></textarea></div>
-                                    <div class="col-md-12">
-                                        <button id="submit" class="book-now submit" type="submit">Submit Now</button>
-                                    </div>
-                                </div>
-                            </form>
+                            <p>For questions about your stay or a reservation, contact us by email or phone.</p>
+                            <p><a class="book-now" href="mailto:info@contempohb.com">Email the hotel</a></p>
+                            <p><a href="tel:+50522649160">Call the hotel (+505 2264-9160)</a></p>
                         </div>
                     </div>
                     <aside class="col-md-4 column">
@@ -403,11 +396,15 @@
 <script src="js/script.js" type="text/javascript"></script>
 <script src="js/jquery.simpleWeather.min.js"></script>
 
-<script type="text/javascript">
-    var lang = "en";
-</script>
-<!-- nearbooking updated -->
-<script src="js/nearby.js"></script>
+<div id="reservas-hotel"></div>
+<script
+    src="https://www.nearbybooking.com/widget.js?v=21"
+    data-rel-hotel="hotel-contempo"
+    data-rel-name="Hotel Contempo"
+    data-rel-language="en"
+    data-rel-target="reservas-hotel"
+    defer
+></script>
 
 </body>
 </html>

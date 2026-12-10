@@ -227,7 +227,7 @@
 										</div>
 										<div class="offer-detail">
 											<h3><a title="">Paquete Volcám</a></h3>
-											<div class="cost">Descubrí uno de los únicos lagos de lava en el mundo. A solo 10 minutos de nuestro hotel.<strong class="nearby_rel">¡Reserva ya!</strong>
+											<div class="cost">Descubrí uno de los únicos lagos de lava en el mundo. A solo 10 minutos de nuestro hotel.<strong><a href="/reservas.html" data-rel-open="reservas-hotel">¡Reserva ya!</a></strong>
 										</div>
 										</div>
 									</div><!-- Offer -->
@@ -247,7 +247,7 @@
 										</div>
 										<div class="offer-detail">
 											<h3><a title="">Escape Romántico</a></h3>
-											<div class="cost">Vive un escape romántico verdadero en Managua, Nicaragua<strong class="nearby_rel">Reservando ya</strong>este paquete especial.</div>
+											<div class="cost">Vive un escape romántico verdadero en Managua, Nicaragua<strong><a href="/reservas.html" data-rel-open="reservas-hotel">Reservando ya</a></strong>este paquete especial.</div>
 										</div>
 									</div><!-- Offer -->
 								</div>
@@ -564,19 +564,15 @@
 		});
 	</script>
 
-	<!-- nearbooking updated -->
-	<script type="text/javascript">
-	var __nby_opciones = __nby_opciones || {
-	    cuenta: 2,
-	    idioma: "en",
-	    canal: 1
-	};
-	(function (d) {
-	    var t = d.createElement("script"); t.type = "text/javascript"; t.async = true;
-	    t.src = "https://rel.nearbybooking.com/cdn/widget.js";
-	    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(t, s);
-	})(document);
-	</script>
+	<div id="reservas-hotel"></div>
+	<script
+	    src="https://www.nearbybooking.com/widget.js?v=21"
+	    data-rel-hotel="hotel-contempo"
+	    data-rel-name="Hotel Contempo"
+	    data-rel-language="es"
+	    data-rel-target="reservas-hotel"
+	    defer
+	></script>
 
 </body>
 </html>

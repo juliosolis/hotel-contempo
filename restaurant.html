@@ -82,7 +82,7 @@
 			<div class="container">
 				<nav>
 					<ul>
-						<li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+						<li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
 
 						<li><a href="rooms.html" title="rooms hotel nicaragua contempo">Rooms</a></li>
 						<li><a href="facilities.html" title="rooms hotel nicaragua facilities">Facilities</a></li>
@@ -112,7 +112,7 @@
 
 		<div class="responsive-menu">
 			<ul>
-				<li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+				<li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
 				<li><a href="rooms.html" title="">Rooms</a></li>
 				<li><a href="restaurant.html" title="">Azul restaurant</a></li>
 				<li><a href="facilities.html" title="">Facilities</a></li>
@@ -405,11 +405,17 @@
 			});
 
 		});
-		var lang = "en";
 	</script>
 
-	<!-- nearbooking updated -->
-	<script src="js/nearby.js"></script>
+	<div id="reservas-hotel"></div>
+	<script
+	    src="https://www.nearbybooking.com/widget.js?v=21"
+	    data-rel-hotel="hotel-contempo"
+	    data-rel-name="Hotel Contempo"
+	    data-rel-language="en"
+	    data-rel-target="reservas-hotel"
+	    defer
+	></script>
 
 </body>
 </html>

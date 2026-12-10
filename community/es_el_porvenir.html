@@ -345,19 +345,15 @@
 	<script src="../js/script.js" type="text/javascript"></script>
 	<script src="../js/jquery.simpleWeather.min.js"></script>
 
-	<!-- nearbooking updated -->
-	<script type="text/javascript">
-	var __nby_opciones = __nby_opciones || {
-	    cuenta: 2,
-	    idioma: "en",
-	    canal: 1
-	};
-	(function (d) {
-	    var t = d.createElement("script"); t.type = "text/javascript"; t.async = true;
-	    t.src = "https://cdn.nearbybooking.com/widget.js";
-	    var s = d.getElementsByTagName("script")[0]; s.parentNode.insertBefore(t, s);
-	})(document);
-	</script>
+	<div id="reservas-hotel"></div>
+	<script
+	    src="https://www.nearbybooking.com/widget.js?v=21"
+	    data-rel-hotel="hotel-contempo"
+	    data-rel-name="Hotel Contempo"
+	    data-rel-language="es"
+	    data-rel-target="reservas-hotel"
+	    defer
+	></script>
 
 </body>
 </html>
