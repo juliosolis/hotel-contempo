@@ -303,8 +303,22 @@ nav > ul > li > a:hover{
     margin: 0;
 }
 .contact-actions .contact-whatsapp {
-    background: #08765b;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 12px 22px;
+    border-radius: 4px;
+    background: #0a6f55;
     color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: none;
+}
+.contact-whatsapp .fa-whatsapp {
+    flex: none;
+    font-size: 24px;
 }
 .contact-actions .contact-whatsapp::before {
     content: none;
