@@ -293,6 +293,30 @@ nav > ul > li > a:hover{
     }
 }
 
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+.comment-form.center .contact-actions .book-now {
+    margin: 0;
+}
+.contact-actions .contact-whatsapp {
+    background: #08765b;
+    color: #fff;
+}
+.contact-actions .contact-whatsapp::before {
+    content: none;
+}
+.contact-actions .contact-whatsapp:hover {
+    background: #075c47;
+}
+.contact-actions a:focus-visible {
+    outline: 2px solid #163b33;
+    outline-offset: 3px;
+}
+
 .comment-form .input-fields input.newsletter{
     color: #ffffff;
     border: 0;
