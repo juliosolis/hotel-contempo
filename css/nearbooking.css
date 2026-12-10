@@ -293,6 +293,44 @@ nav > ul > li > a:hover{
     }
 }
 
+.contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+.comment-form.center .contact-actions .book-now {
+    margin: 0;
+}
+.contact-actions .contact-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 52px;
+    padding: 12px 22px;
+    border-radius: 4px;
+    background: #0a6f55;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 700;
+    text-transform: none;
+}
+.contact-whatsapp .fa-whatsapp {
+    flex: none;
+    font-size: 24px;
+}
+.contact-actions .contact-whatsapp::before {
+    content: none;
+}
+.contact-actions .contact-whatsapp:hover {
+    background: #075c47;
+}
+.contact-actions a:focus-visible {
+    outline: 2px solid #163b33;
+    outline-offset: 3px;
+}
+
 .comment-form .input-fields input.newsletter{
     color: #ffffff;
     border: 0;
