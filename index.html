@@ -125,7 +125,7 @@
             <div class="container">
                 <nav>
                     <ul>
-                        <li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+                        <li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
                         <li><a href="rooms.html" title="rooms hotel nicaragua contempo">Rooms</a></li>
                         <li><a href="facilities.html" title="rooms hotel nicaragua facilities">Facilities</a></li>
                         <li><a href="community/community.html" title="nicaragua traveling">Blog</a></li>
@@ -154,7 +154,7 @@
 
         <div class="responsive-menu">
             <ul>
-                <li class="nearby_rel"><a><span class="orange_color" title="">Book it Now</span></a></li>
+                <li><a href="/booking.html" data-rel-open="reservas-hotel"><span class="orange_color" title="">Book it Now</span></a></li>
                 <li><a href="rooms.html" title="">Rooms</a></li>
                 <li><a href="restaurant.html" title="">Azul restaurant</a></li>
                 <li><a href="facilities.html" title="">Facilities</a></li>
@@ -262,8 +262,8 @@
                                     <div class="offer-detail">
                                         <h3><a title="">Volcano Package</a></h3>
                                         <div class="cost"> Trip to Nicaragua and enjoy of the Masaya volcano. One of the
-                                            only lava lakes in the world.<strong class="nearby_rel">Book it
-                                                now!</strong>
+                                            only lava lakes in the world.<strong><a href="/booking.html" data-rel-open="reservas-hotel">Book it
+                                                now!</a></strong>
                                         </div>
                                     </div>
                                 </div><!-- Offer -->
@@ -283,8 +283,7 @@
                                     </div>
                                     <div class="offer-detail">
                                         <h3><a title="">Romantic Escape</a></h3>
-                                        <div class="cost">Live a truly romantic escape in Managua<strong
-                                                class="nearby_rel">Book it now</strong>.
+                                        <div class="cost">Live a truly romantic escape in Managua<strong><a href="/booking.html" data-rel-open="reservas-hotel">Book it now</a></strong>.
                                         </div>
                                     </div>
                                 </div><!-- Offer -->
@@ -643,22 +642,15 @@
     });
 </script>
 
-<!-- nearbooking updated -->
-<script type="text/javascript">
-    var __nby_opciones = __nby_opciones || {
-        cuenta: 2,
-        idioma: "en",
-        canal: 1
-    };
-    (function (d) {
-        var t = d.createElement("script");
-        t.type = "text/javascript";
-        t.async = true;
-        t.src = "https://rel.nearbybooking.com/cdn/widget.js";
-        var s = d.getElementsByTagName("script")[0];
-        s.parentNode.insertBefore(t, s);
-    })(document);
-</script>
+<div id="reservas-hotel"></div>
+<script
+    src="https://www.nearbybooking.com/widget.js?v=21"
+    data-rel-hotel="hotel-contempo"
+    data-rel-name="Hotel Contempo"
+    data-rel-language="en"
+    data-rel-target="reservas-hotel"
+    defer
+></script>
 
 </body>
 </html>

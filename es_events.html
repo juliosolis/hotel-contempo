@@ -80,7 +80,7 @@
 			<div class="container">
 				<nav>
 					<ul>
-                        <li class="nearby_rel"><a><span class="orange_color">Reserve Ahora</span></a></li>
+                        <li><a href="/reservas.html" data-rel-open="reservas-hotel"><span class="orange_color">Reserve Ahora</span></a></li>
 						<li><a href="es_rooms.html" title="">Habitaciones</a></li>
 						<li><a href="es_facilities.html" title="">Servicios</a></li>
 						<li><a href="community/community.html" title="nicaragua traveling">Blog</a></li>
@@ -583,11 +583,17 @@
 			});
 
 		});
-		var lang = "es";
 	</script>
 
-<!-- nearbooking updated -->
-<script src="js/nearby.js"></script>
+<div id="reservas-hotel"></div>
+<script
+    src="https://www.nearbybooking.com/widget.js?v=21"
+    data-rel-hotel="hotel-contempo"
+    data-rel-name="Hotel Contempo"
+    data-rel-language="es"
+    data-rel-target="reservas-hotel"
+    defer
+></script>
 
 </body>
 </html>
