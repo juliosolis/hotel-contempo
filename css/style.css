@@ -4714,6 +4714,7 @@ h2.side-title span {
     padding:30px;
     width:100%;
 }
+.sidebar .widget-title h2,
 .sidebar .widget-title h4 {color:#555555;}
 .sidebar .widget {margin-bottom:70px;}
 .sidebar .widget:last-child {margin:0;}
@@ -5177,6 +5178,7 @@ footer {
     margin-bottom:25px;
     width:100%;
 }
+.widget-title > h2,
 .widget-title > h4 {
     color:#ffffff;
     float:left;

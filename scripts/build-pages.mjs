@@ -35,4 +35,10 @@ for (const path of files) {
 }
 
 writeFileSync(join(output, '404.html'), '<!doctype html><html lang="en"><meta charset="utf-8"><title>Page not found | Hotel Contempo</title><h1>Page not found</h1><p><a href="/">Hotel Contempo</a></p></html>');
+writeFileSync(join(output, '_redirects'), [
+    '/booking https://www.nearbybooking.com/rel/hotel-contempo?lang=en 302',
+    '/booking.html https://www.nearbybooking.com/rel/hotel-contempo?lang=en 302',
+    '/reservas https://www.nearbybooking.com/rel/hotel-contempo?lang=es 302',
+    '/reservas.html https://www.nearbybooking.com/rel/hotel-contempo?lang=es 302',
+].join('\n') + '\n');
 console.log(output);
