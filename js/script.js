@@ -2,19 +2,21 @@ jQuery(document).ready(function() {
         "use strict";
 
         /*=================== Simple Weather Plugin ===================*/
-        $.simpleWeather({
-            location: 'London, United Kingdom',
-            woeid: '',
-            unit: 'c',
-            success: function(weather) {
-             var html = $("#weather").after('<img  src="images/weather/'+weather.code+'.png"><div class="weather-detail"><div class="weather-city">'+weather.city+', '+weather.region+'</div><span class="temprature"><i class="icon-'+weather.code+'"></i>'+weather.temp+'&deg; <i>'+weather.units.temp+'<i></span></div>');
+        if ($("#weather").length && $.simpleWeather) {
+            $.simpleWeather({
+                location: 'London, United Kingdom',
+                woeid: '',
+                unit: 'c',
+                success: function(weather) {
+                 var html = $("#weather").after('<img  src="images/weather/'+weather.code+'.png"><div class="weather-detail"><div class="weather-city">'+weather.city+', '+weather.region+'</div><span class="temprature"><i class="icon-'+weather.code+'"></i>'+weather.temp+'&deg; <i>'+weather.units.temp+'<i></span></div>');
 
-            $("#weather").html(html);
-            },
-            error: function(error) {
-            $("#weather").html('<p>'+error+'</p>');
-            }
-        });
+                $("#weather").html(html);
+                },
+                error: function(error) {
+                $("#weather").html('<p>'+error+'</p>');
+                }
+            });
+        }
 
 
         /*=================== Gallery Tabs ===================*/
@@ -189,7 +191,8 @@ jQuery(document).ready(function() {
             $(".responsive-menu").removeClass("slidein");
         });
         $(".responsive-menu").on("click",function(e){
-            e.stopPropagation();
+            // NearbyBooking handles its links at the document level.
+            if (!$(e.target).closest("a[data-rel-open]").length) e.stopPropagation();
         });
         $(".responsive-menu li.menu-item-has-children > a").on("click",function(){
             $(this).parent().siblings().children("ul").slideUp();

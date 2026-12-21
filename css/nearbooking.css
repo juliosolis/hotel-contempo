@@ -331,6 +331,90 @@ nav > ul > li > a:hover{
     outline-offset: 3px;
 }
 
+:is(.hotel-home, .hotel-contact) main {
+    clear: both;
+    display: flow-root;
+}
+
+.home-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero-image {
+    display: block;
+    width: 100%;
+    height: min(47vw, 550px);
+    object-fit: cover;
+}
+
+.home-hero .tp-banner-container {
+    position: absolute;
+    inset: 0;
+}
+
+.home-hero .tp-banner:not(.revslider-initialised) {
+    visibility: hidden;
+}
+
+.home-hero .tp-loader {
+    display: none;
+}
+
+.hotel-home .destination > .hotel-heading {
+    color: #fff;
+    float: left;
+    font-size: 34px;
+    font-weight: 700;
+    margin: 0 0 10px;
+    width: 100%;
+}
+
+:is(.hotel-home, .hotel-contact) .title > .hotel-heading {
+    width: 100%;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 38px;
+    margin: 13px 0 0;
+    text-transform: uppercase;
+}
+
+:is(.hotel-home, .hotel-contact) :is(.title h4, .title > .hotel-heading, nav .orange_color, .responsive-menu .orange_color, .cost > strong > a[data-rel-open], a.orange_color) {
+    color: #a74920;
+}
+
+:is(.hotel-home, .hotel-contact) .topbar .address a.orange_color {
+    color: #ffb486;
+}
+
+.hotel-contact :is(.title, .sidebar .widget-title) > span {
+    color: #666;
+}
+
+.hotel-contact #TA_selfserveprop644 .widSSPWriteReview a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+}
+
+.hotel-contact .contact-actions .book-now:not(.contact-whatsapp) {
+    background: #176588;
+    color: #fff;
+}
+
+:is(.hotel-home, .hotel-contact) .contact-details:not(.dark) {
+    background: #a74920;
+}
+
+:is(.hotel-home, .hotel-contact) .bottom-footer > div > p > a {
+    text-decoration: underline;
+}
+
+.hotel-contact .room-gallery img,
+:is(.hotel-home, .hotel-contact) :is(.offer-img, .offers-widget) img {
+    height: auto;
+}
+
 .comment-form .input-fields input.newsletter{
     color: #ffffff;
     border: 0;
