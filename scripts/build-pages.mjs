@@ -3,9 +3,9 @@ import { copyFileSync, mkdirSync, mkdtempSync, readFileSync, statSync, writeFile
 import { dirname, join } from 'node:path';
 
 const site = new URL(process.argv[2] ?? 'https://hotel-contempo.pages.dev');
-if (site.protocol !== 'https:' || (!site.hostname.endsWith('.pages.dev') && site.hostname !== 'hotelcontempo.com') ||
+if (site.protocol !== 'https:' || (!site.hostname.endsWith('.pages.dev') && site.hostname !== 'www.hotelcontempo.com') ||
     site.port || site.pathname !== '/' || site.username || site.password || site.search || site.hash) {
-    throw new Error('Provide the HTTPS Cloudflare Pages origin or https://hotelcontempo.com.');
+    throw new Error('Provide the HTTPS Cloudflare Pages origin or https://www.hotelcontempo.com.');
 }
 
 // Create each upload in an empty folder so it cannot include stale or private files.
