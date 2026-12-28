@@ -387,6 +387,10 @@ nav > ul > li > a:hover{
     color: #ffb486;
 }
 
+:is(.hotel-home, .hotel-contact) .responsive-menu ul li .orange_color {
+    color: #ffb486;
+}
+
 .hotel-contact :is(.title, .sidebar .widget-title) > span {
     color: #666;
 }
